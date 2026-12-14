@@ -1,6 +1,18 @@
-# NovaBank - Simple Banking System
+<p align="center">
+  <img src="https://img.shields.io/badge/Daffodil%20International%20University-0A3D91?style=for-the-badge" alt="DIU">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Concepts-OOP-2E8B57?style=for-the-badge" alt="OOP">
+  <img src="https://img.shields.io/badge/GUI-Swing-blue?style=for-the-badge" alt="Swing">
+</p>
 
-A beginner-friendly Java Swing desktop banking application. The interface uses one main window with a simple input area, clearly coloured action buttons, bordered white panels, an account table and a recent-transactions area.
+<h1 align="center">NovaBank - Simple Banking System</h1>
+
+<p align="center">
+  A beginner-friendly Java Swing desktop banking application.<br>
+  Built at Daffodil International University by <b>Zuvin Zawad</b> (ID: 252-35-052).
+</p>
+
+The interface uses one main window with a simple input area, clearly coloured action buttons, bordered white panels, an account table and a recent-transactions area.
 
 ## Features
 
@@ -62,3 +74,9 @@ src/
 ## Limitations
 
 This is an educational banking simulator, not a real banking service. Accounts and transactions are stored in `ArrayList` objects and are lost when the program closes. There is no real payment processing, login system or database.
+
+## Author
+
+**Zuvin Zawad**<br>
+ID: 252-35-052<br>
+Daffodil International University
