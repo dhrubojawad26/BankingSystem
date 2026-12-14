@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/GUI-Swing-blue?style=for-the-badge" alt="Swing">
 </p>
 
-<h1 align="center">NovaBank - Simple Banking System</h1>
+<h1 align="center">DIU - Banking System</h1>
 
 <p align="center">
   A beginner-friendly Java Swing desktop banking application.<br>
